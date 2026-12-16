@@ -16,7 +16,7 @@
 
 ## Stack
 
-- Analysis / Análise: Python (pandas, scikit-learn, statsmodels), Jupyter or Colab
+- Analysis / Análise: Python (pandas, scikit-learn, statsmodels), Jupyter
 - Website / Site: Astro (TypeScript), with PT and EN routes
 - Main reference / Referência principal: *An Introduction to Statistical Learning with Python* (ISLP)
 
